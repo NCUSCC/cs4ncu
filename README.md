@@ -33,7 +33,7 @@
 
 **我们强烈建议您在线阅读，以获得最佳体验。**
 
-**➡️ [https://cs4ncu.space/](https://cs4ncu.space/)**
+**➡️ [https://cs4ncu.tech/](https://cs4ncu.tech/)**
 
 ---
 
