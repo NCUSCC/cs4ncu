@@ -57,3 +57,4 @@ tags:
 *   [@AriaLEntropy](https://github.com/AriaLEntropy) - 勇敢为你，无畏地做白日梦。 (2026-2-07)
 *   [@silunuo](https://github.com/silunuo) - 关注塔菲喵，关注塔菲谢谢喵 (2026-02-21)
 *   [@xue274](https://github.com/xue274) - 来自惠州的打卡，认识你们我很开心。😘 (2026-2-23)
+*   [@ych3star](https://github.com/ych3star) - 尽力之后，我选择随缘。 (2026-6-29)
